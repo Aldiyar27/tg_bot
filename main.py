@@ -39,5 +39,3 @@ async def main():
 if __name__ == "__main__":
     asyncio.run(main())
 
-
-# TOKEN = "7947796076:AAEv7BwjEnSINpfT3Ki7HVjOZd0alnqvBls"
